@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+ibm-db
+ibm-db-sa
+sqlalchemy
+python-dotenv
+pandas
